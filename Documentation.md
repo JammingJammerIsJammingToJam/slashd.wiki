@@ -1,26 +1,53 @@
-Commands:
-let - declares a variable; alters a variables value
-go - goes to the line specified
-del - deletes a variable
-if - checks if a condition is True; if the condition is False, goes to the line specified
-out - outputs a value to the terminal
-/ - a comment
+# Commands:  
+- **`let`** - Declares a variable; alters a variable's value  
+- **`go`** - Jumps to the specified line  
+- **`del`** - Deletes a variable  
+- **`if`** - Checks if a condition is `True`; if `False`, jumps to the specified line  
+- **`out`** - Outputs a value to the terminal 
+- **`/`** - Indicates a comment  
 
-Syntax:
-: - used to indicate a variable
-/ - used to separate tokens in a command; can be used for a comment
-() - used to enclose a single mathematical operation
+# Syntax:  
+- **`:`** - Indicates a variable  
+- **`/`** - Separates tokens in a command; also used for comments  
+- **`()`** - Encloses a single mathematical operation or comparison
 
-Operators:
-+ - addition operator
-- - subtraction operator
-| - division operator
-* - multiplication operator
-^ - exponent operator
+# Operators:  
+- **`+`** - Addition operator  
+- **`-`** - Subtraction operator  
+- **`|`** - Division operator  
+- **`*`** - Multiplication operator  
+- **`^`** - Exponent operator  
 
-Comparisons:
-= - checks if two values are equal
->= - checks if the first value is greater than or equal to the second
-<= - checks if the first value is less than or equal to the second
-> - checks if the first value is greater than the second
-< - checks if the first value is less than the second
+# Comparisons:
+- **`=`** - Checks if two values are equal  
+- **`>=`** - Checks if the first value is greater than or equal to the second  
+- **`<=`** - Checks if the first value is less than or equal to the second  
+- **`>`** - Checks if the first value is greater than the second  
+- **`<`** - Checks if the first value is less than the second  
+
+# Examples:
+- **`let/x/10/`** - Assigns the value of 10 to x
+- **`go/10/`** - Goes to line 10
+- **`out/:x/`** - Outputs the value of x
+- **`out/Hello World!/`** - Outputs **`Hello World!`**
+- **`del/x/`** - Deletes variable x
+- **`let/y/5/`** - Assigns the value of 5 to y
+- **`if/(y>=3)/7/`** - Checks if y is greater than or equal to 3. If not it will jump to line 7
+- **`/ This is a comment`** - A comment
+
+# /r in practice:
+This code is an example of /r code that solves Project Euler Question 1:
+```
+let/x/0/
+let/a/0/
+let/x/(:x+1)/
+let/y/(:x%3)/
+let/z/(:x%5)/
+if/(:y=0)/9/
+let/a/(:a+:x)/
+go/11/
+if/(:z=0)/11/
+let/a/(:a+:x)/
+if/(:x=999)/3/
+out/:a/
+```
