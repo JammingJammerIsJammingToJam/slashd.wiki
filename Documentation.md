@@ -2,8 +2,9 @@
 - **`let`** - Declares a variable; alters a variable's value  
 - **`go`** - Jumps to the specified line  
 - **`del`** - Deletes a variable  
-- **`if`** - Checks if a condition is `True`; if `False`, jumps to the specified line  
-- **`out`** - Outputs a value to the terminal 
+- **`if`** - Checks if a condition is **`True`**; if **`False`**, jumps to the specified line  
+- **`out`** - Outputs a value to the terminal
+- **`in`** - Assigns an input from a user to a variable
 - **`/`** - Indicates a comment  
 
 # Syntax:  
@@ -33,6 +34,7 @@
 - **`del/x/`** - Deletes variable x
 - **`let/y/5/`** - Assigns the value of 5 to y
 - **`if/(y>=3)/7/`** - Checks if y is greater than or equal to 3. If not it will jump to line 7
+- **`in/x/`** - Asks the user for an input and assigns the value to variable x
 - **`/ This is a comment`** - A comment
 
 # /r in practice:
