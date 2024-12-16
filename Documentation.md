@@ -5,6 +5,7 @@
 - **`if`** - Checks if a condition is **`True`**; if **`False`**, jumps to the specified line  
 - **`out`** - Outputs a value to the terminal
 - **`in`** - Assigns an input from a user to a variable
+- **`run`** - Executes a slashr file in the same environment
 - **`/`** - Indicates a comment  
 
 # Syntax:  
@@ -36,6 +37,7 @@
 - **`if/(y>=3)/7/`** - Checks if y is greater than or equal to 3. If not it will jump to line 7
 - **`in/x//`** - Asks the user for an input and assigns the value to variable x
 - **`in/x/What is the time? /`** - Outputs **`What is the time? `** and asks the user for an input and assigns the value to variable x on the same line
+- **`run/text.slashr/`** - Executes the code in text.slashr in the same environment
 - **`/ This is a comment`** - A comment
 
 # /r in practice:
