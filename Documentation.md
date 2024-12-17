@@ -34,7 +34,7 @@
 - **`out/Hello World!/`** - Outputs **`Hello World!`**
 - **`del/x/`** - Deletes variable x
 - **`let/y/5/`** - Assigns the value of 5 to y
-- **`if/(y>=3)/7/`** - Checks if y is greater than or equal to 3. If not it will jump to line 7
+- **`if/(:y>=3)/7/`** - Checks if y is greater than or equal to 3. If not it will jump to line 7
 - **`in/x//`** - Asks the user for an input and assigns the value to variable x
 - **`in/x/What is the time? /`** - Outputs **`What is the time? `** and asks the user for an input and assigns the value to variable x on the same line
 - **`run/text.slashr/`** - Executes the code in text.slashr in the same environment
