@@ -27,6 +27,12 @@
 - **`>`** - Checks if the first value is greater than the second  
 - **`<`** - Checks if the first value is less than the second  
 
+# String Manipulation
+- These are used in the same way as operators
+- **`"+`** - Joins two strings together
+- **`"=`** - Gets the character at a certain index in a string
+- **`"*`** - Multiplies a string
+
 # Examples:
 - **`let/x/10/`** - Assigns the value of 10 to x
 - **`go/10/`** - Goes to line 10
@@ -39,6 +45,9 @@
 - **`in/x/What is the time? /`** - Outputs **`What is the time? `** and asks the user for an input and assigns the value to variable x on the same line
 - **`run/text.slashr/`** - Executes the code in text.slashr in the same environment
 - **`/ This is a comment`** - A comment
+- **`let/string/(hello "+world)/`** - This sets the value of variable string to **`hello world`**
+- **`let/string/(hello"=1)/`** - This sets the value of variable string to **`e`**
+- **`let/string/(hello "*3)/`** - This sets the value of variable string to **`hello hello hello `**
 
 # /r in practice:
 This code is an example of /r code that solves Project Euler Question 1:
