@@ -32,6 +32,11 @@
 - **`"+`** - Joins two strings together
 - **`"=`** - Gets the character at a certain index in a string
 - **`"*`** - Multiplies a string
+- **`"-`** - Removes a character from a string at a certain index
+
+# Miscellaneous
+- Random stuff
+- **`<>`** - An operator that finds a random integer within a range of numbers eg let/x/(1<>10)/ sets the value of x to a random integer from 1 to 10
 
 # Examples:
 - **`let/x/10/`** - Assigns the value of 10 to x
