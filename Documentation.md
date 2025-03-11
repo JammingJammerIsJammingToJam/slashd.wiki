@@ -54,8 +54,8 @@
 - **`let/string/(hello"=1)/`** - This sets the value of variable string to **`e`**
 - **`let/string/(hello "*3)/`** - This sets the value of variable string to **`hello hello hello `**
 
-# /r in practice:
-This code is an example of /r code that solves Project Euler Question 1:
+# /d in practice:
+This code is an example of /d code that solves Project Euler Question 1:
 ```
 let/x/0/
 let/a/0/
